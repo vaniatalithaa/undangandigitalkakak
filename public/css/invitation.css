@@ -4242,3 +4242,52 @@ body.cover-locked .cover {
         padding: 18px 14px;
     }
 }
+
+
+/* =====================================
+   FIX TAMPILAN NOMOR REKENING MANDIRI
+===================================== */
+
+#gift .gift-details .gift-account-card {
+    background: linear-gradient(
+        135deg,
+        #003b70 0%,
+        #00529b 52%,
+        #0878bd 100%
+    ) !important;
+
+    color: #ffffff !important;
+    text-align: left !important;
+}
+
+#gift .gift-details .gift-account-name,
+#gift .gift-details .gift-account-number,
+#gift .gift-details .gift-bank-logo {
+    color: #ffffff !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+#gift .gift-details .gift-account-bank {
+    color: #ffe27a !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+#gift .gift-details .gift-account-number {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.2px !important;
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    #gift .gift-details .gift-account-card {
+        min-height: 225px !important;
+        padding: 22px 18px !important;
+    }
+
+    #gift .gift-details .gift-account-number {
+        font-size: 18px !important;
+    }
+}
