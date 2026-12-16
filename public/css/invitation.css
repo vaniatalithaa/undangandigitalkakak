@@ -4291,3 +4291,401 @@ body.cover-locked .cover {
         font-size: 18px !important;
     }
 }
+
+/* ==========================================
+   MOBILE LAYOUT POLISH
+   Aturan final untuk menjaga semua bagian nyaman di layar HP.
+========================================== */
+@media (max-width: 767px) {
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    body {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .section {
+        padding: 58px 18px;
+    }
+
+    .section-title {
+        margin-bottom: 22px;
+        font-size: clamp(32px, 9vw, 44px);
+    }
+
+    .section-copy {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .cover {
+        min-height: 100svh;
+        padding: 36px 18px 62px;
+    }
+
+    .cover-content {
+        width: 100%;
+        padding: 12px 0;
+    }
+
+    .cover h1 {
+        font-size: clamp(54px, 15vw, 82px);
+        line-height: 1.08;
+    }
+
+    .cover-kicker {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .cover-date {
+        margin-bottom: 24px;
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .cover-recipient strong {
+        font-size: 27px;
+    }
+
+    .cover-bottom {
+        bottom: 8px;
+        font-size: 8px;
+        letter-spacing: .5px;
+    }
+
+    .welcome-hero {
+        height: min(72svh, 470px);
+        min-height: 350px;
+    }
+
+    .welcome-heading {
+        top: max(24px, env(safe-area-inset-top));
+        left: 18px;
+        right: 18px;
+    }
+
+    .welcome-heading h1 {
+        font-size: clamp(42px, 12vw, 60px);
+        line-height: 1.15;
+    }
+
+    .welcome-details {
+        padding: 0 18px 42px;
+    }
+
+    .welcome-initials span {
+        font-size: clamp(56px, 16vw, 72px);
+    }
+
+    .couple-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .person {
+        width: 100%;
+    }
+
+    .portrait {
+        width: min(68vw, 230px);
+    }
+
+    .ampersand {
+        font-size: 34px;
+        line-height: 1;
+    }
+
+    .countdown-section {
+        min-height: 400px;
+        padding: 70px 16px;
+    }
+
+    .countdown-content h2 {
+        font-size: clamp(34px, 10vw, 48px);
+    }
+
+    .countdown {
+        gap: clamp(6px, 2vw, 12px);
+    }
+
+    .countdown div {
+        width: clamp(60px, 19vw, 72px);
+        height: clamp(60px, 19vw, 72px);
+    }
+
+    .countdown strong {
+        font-size: 24px;
+    }
+
+    .story-photo-collage {
+        width: min(100%, 370px) !important;
+        height: 350px !important;
+        margin: 12px auto 22px !important;
+    }
+
+    .story-photo-left {
+        top: 0 !important;
+        left: 3% !important;
+        width: 62% !important;
+        height: 270px !important;
+    }
+
+    .story-photo-left img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center 45% !important;
+    }
+
+    .story-photo-right {
+        top: 95px !important;
+        right: 3% !important;
+        width: 53% !important;
+        height: 235px !important;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 8px !important;
+        width: 100%;
+    }
+
+    .gallery-grid img,
+    .gallery-item img {
+        width: 100%;
+    }
+
+    .event-section {
+        padding: 58px 16px !important;
+    }
+
+    .event-wrapper,
+    .event-content {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .event-location-row {
+        gap: 10px;
+    }
+
+    .gift-section,
+    .wishes-section {
+        padding: 58px 18px !important;
+    }
+
+    .gift-section::before,
+    .wishes-section::before {
+        inset: 9px;
+    }
+
+    .gift-section > *,
+    .wishes-section > * {
+        max-width: 100%;
+    }
+
+    .gift-section .gift-account-card,
+    .gift-section .gift-address-card,
+    .gift-section .gift-location-card,
+    .wishes-section .wishes-form {
+        width: 100%;
+        max-width: 480px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #gift .gift-details .gift-account-number {
+        overflow-wrap: anywhere;
+        font-size: clamp(15px, 4.5vw, 18px) !important;
+        letter-spacing: .7px !important;
+    }
+
+    .wishes-section .wishes-form {
+        padding: 17px 14px;
+    }
+
+    .wishes-section input,
+    .wishes-section select,
+    .wishes-section textarea {
+        min-height: 46px;
+        font-size: 16px;
+    }
+
+    .wishes-section textarea {
+        min-height: 110px;
+    }
+
+    .closing-section {
+        padding: 60px 18px calc(95px + env(safe-area-inset-bottom));
+    }
+
+    .closing-section h2 {
+        font-size: clamp(54px, 15vw, 76px);
+    }
+
+    .bottom-nav {
+        right: 10px;
+        left: 10px;
+        bottom: max(10px, env(safe-area-inset-bottom));
+        justify-content: space-around;
+        gap: 6px;
+        padding: 11px 10px;
+        border-radius: 24px;
+    }
+
+    .bottom-nav a {
+        flex: 1 1 0;
+        min-width: 0;
+        padding: 5px 2px;
+        text-align: center;
+        font-size: clamp(8px, 2.5vw, 10px);
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 380px) {
+    .section {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .countdown-section {
+        padding-right: 10px;
+        padding-left: 10px;
+    }
+
+    .countdown div {
+        width: 58px;
+        height: 58px;
+    }
+
+    .countdown strong {
+        font-size: 21px;
+    }
+
+    .bottom-nav {
+        right: 6px;
+        left: 6px;
+        gap: 2px;
+        padding-right: 6px;
+        padding-left: 6px;
+    }
+}
+
+/* Bride and groom: kartu tetap berdampingan dan isi tiap kolom membungkus rapi. */
+@media (max-width: 767px) {
+    .couple-section {
+        padding: 54px 18px 66px !important;
+    }
+
+    .couple-section > .section-title {
+        margin-bottom: 28px !important;
+        font-size: clamp(36px, 10vw, 46px) !important;
+    }
+
+    .couple-section .couple-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) 26px minmax(0, 1fr) !important;
+        align-items: start !important;
+        gap: 8px !important;
+        width: 100% !important;
+        max-width: 560px !important;
+        margin: 0 auto !important;
+    }
+
+    .couple-section .couple-grid > .person {
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        margin: 0 auto !important;
+        overflow-wrap: anywhere;
+    }
+
+    .couple-section .couple-grid > .ampersand {
+        display: block !important;
+        grid-column: 2 !important;
+        grid-row: 1 !important;
+        align-self: center !important;
+        margin: 0 !important;
+        font-size: 25px !important;
+        line-height: 1 !important;
+    }
+
+    .couple-section .person .portrait {
+        width: min(100%, 230px) !important;
+        height: clamp(165px, 52vw, 250px) !important;
+        margin-bottom: 12px !important;
+    }
+
+    .couple-section .person h3 {
+        margin: 0 0 4px !important;
+        font-size: clamp(34px, 9vw, 42px) !important;
+        line-height: 1.15 !important;
+    }
+
+    .couple-section .person .person-fullname {
+        margin: 0 0 8px !important;
+        font-size: clamp(14px, 3.8vw, 18px) !important;
+        line-height: 1.4 !important;
+        overflow-wrap: anywhere;
+    }
+
+    .couple-section .person p:not(.person-fullname) {
+        max-width: none;
+        margin: 0 auto 12px !important;
+        font-size: clamp(10px, 2.9vw, 12px) !important;
+        line-height: 1.55 !important;
+        overflow-wrap: anywhere;
+    }
+
+    .couple-section .person .instagram-button {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        max-width: 100%;
+        min-width: 0 !important;
+        min-height: 42px;
+        margin: 4px auto 0 !important;
+        padding: 9px 5px !important;
+        gap: 5px;
+        font-size: clamp(9px, 2.7vw, 12px) !important;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .event-location-button {
+        min-width: 190px !important;
+        min-height: 48px;
+        padding: 13px 22px !important;
+        color: #fff !important;
+        -webkit-text-fill-color: #fff !important;
+        background: #4f9db9 !important;
+        font-family: Arial, sans-serif !important;
+        font-size: 14px !important;
+        font-weight: 700 !important;
+        line-height: 1.4 !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        text-indent: 0 !important;
+    }
+
+    .event-location-button span {
+        display: inline-block !important;
+        color: #fff !important;
+        -webkit-text-fill-color: #fff !important;
+        font-size: 18px !important;
+        line-height: 1 !important;
+    }
+}
+

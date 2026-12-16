@@ -1133,6 +1133,27 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 </script>
 
+<audio id="weddingAudio" loop preload="auto" autoplay playsinline>
+    <source src="{{ asset('audio/wedding-background.mpeg') }}" type="audio/mpeg">
+</audio>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const audio = document.getElementById('weddingAudio');
+    const openInvitation = document.getElementById('openInvitation');
+    if (!audio) return;
+
+    // Coba putar saat halaman dibuka. Browser yang membatasi autoplay
+    // akan mulai memutar setelah tamu menekan Open Invitation.
+    audio.play().catch(function () {});
+
+    if (openInvitation) {
+        openInvitation.addEventListener('click', function () {
+            audio.play().catch(function () {});
+        });
+    }
+});
+</script>
+
 </body>
 </html>
 
