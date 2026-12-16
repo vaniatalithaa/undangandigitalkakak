@@ -12,7 +12,7 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="{{ asset('css/invitation.css') }}">
+    <link rel="stylesheet" href="{{ asset('css/invitation.css') }}?v={{ filemtime(public_path('css/invitation.css')) }}">
 </head>
 
 <body class="cover-locked">
@@ -430,18 +430,11 @@
 
 
 <!-- FOTO SEBELUM LOVE STORY -->
-<div class="story-photo-collage">
-
-    <div class="story-photo story-photo-left">
-        <img src="{{ asset('images/barengan6.jpeg') }}"
-             alt="Foto prewedding 6">
-    </div>
-
+<div class="story-photo-collage story-photo-single">
     <div class="story-photo story-photo-right">
         <img src="{{ asset('images/barengan5.jpeg') }}"
              alt="Foto prewedding 5">
     </div>
-
 </div>
 
        

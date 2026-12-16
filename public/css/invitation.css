@@ -1077,6 +1077,80 @@ body.cover-locked .cover {
     overflow: hidden !important;
 }
 
+/* =====================================
+   MOBILE SAFE LAYOUT & SINGLE PHOTO COLLAGE
+   Diletakkan terakhir agar menimpa aturan kolase lama yang berulang.
+===================================== */
+.story-photo-collage.story-photo-single {
+    width: min(100% - 32px, 520px) !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 auto 38px !important;
+}
+
+.story-photo-single .story-photo-right {
+    position: relative !important;
+    inset: auto !important;
+    right: auto !important;
+    top: auto !important;
+    width: 100% !important;
+    height: clamp(310px, 78vw, 500px) !important;
+    overflow: hidden !important;
+    background: #d9edf1;
+    clip-path: polygon(0 10%, 9% 10%, 9% 0, 100% 0, 100% 90%, 91% 90%, 91% 100%, 0 100%);
+    -webkit-clip-path: polygon(0 10%, 9% 10%, 9% 0, 100% 0, 100% 90%, 91% 90%, 91% 100%, 0 100%);
+    box-shadow: 0 16px 28px rgba(46, 81, 90, .18);
+}
+
+.story-photo-single .story-photo-right::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 10px;
+    border: 2px solid rgba(154, 204, 215, .9);
+    clip-path: inherit;
+    -webkit-clip-path: inherit;
+    pointer-events: none;
+}
+
+.story-photo-single .story-photo-right img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+}
+
+@media (max-width: 600px) {
+    .section { padding: 62px 16px; }
+
+    .couple-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 24px !important;
+    }
+
+    .person { width: min(100%, 320px); }
+
+    .portrait { width: min(100%, 250px); }
+
+    .person p,
+    .person .person-fullname,
+    .person .social {
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+
+    .person p { font-size: 12px; }
+
+    .story-photo-collage.story-photo-single {
+        width: min(100% - 24px, 390px) !important;
+        margin-bottom: 30px !important;
+    }
+
+    .story-photo-single .story-photo-right {
+        height: min(112vw, 440px) !important;
+    }
+}
+
 
 
 /* =====================================
@@ -4686,6 +4760,169 @@ body.cover-locked .cover {
         -webkit-text-fill-color: #fff !important;
         font-size: 18px !important;
         line-height: 1 !important;
+    }
+}
+
+/* Final mobile override: hindari seluruh elemen kolase dan profil bertumpuk. */
+.story-photo-collage.story-photo-single {
+    width: min(100% - 32px, 520px) !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 auto 38px !important;
+}
+
+.story-photo-collage.story-photo-single .story-photo-right {
+    position: relative !important;
+    inset: auto !important;
+    top: auto !important;
+    right: auto !important;
+    width: 100% !important;
+    height: clamp(310px, 78vw, 500px) !important;
+    overflow: hidden !important;
+    background: #d9edf1;
+    clip-path: polygon(0 10%, 9% 10%, 9% 0, 100% 0, 100% 90%, 91% 90%, 91% 100%, 0 100%);
+    -webkit-clip-path: polygon(0 10%, 9% 10%, 9% 0, 100% 0, 100% 90%, 91% 90%, 91% 100%, 0 100%);
+    box-shadow: 0 16px 28px rgba(46, 81, 90, .18);
+}
+
+.story-photo-collage.story-photo-single .story-photo-right::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: 10px;
+    border: 2px solid rgba(154, 204, 215, .9);
+    clip-path: inherit;
+    -webkit-clip-path: inherit;
+    pointer-events: none;
+}
+
+.story-photo-collage.story-photo-single .story-photo-right img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+}
+
+@media (max-width: 600px) {
+    .couple-section .couple-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 26px !important;
+        max-width: 330px !important;
+    }
+
+    .couple-section .couple-grid > .ampersand {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+        justify-self: center;
+    }
+
+    .couple-section .person {
+        width: 100% !important;
+        overflow-wrap: anywhere;
+    }
+
+    .couple-section .person .instagram-button {
+        width: 100%;
+        min-width: 0 !important;
+    }
+
+    .story-photo-collage.story-photo-single {
+        width: min(100% - 72px, 330px) !important;
+        margin-bottom: 26px !important;
+    }
+
+    .story-photo-collage.story-photo-single .story-photo-right {
+        height: min(94vw, 370px) !important;
+    }
+}
+
+/* Aturan paling akhir untuk profil di HP: flex kolom mencegah lebar teks mengecil. */
+@media screen and (max-width: 767px) {
+    .couple-section .couple-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        width: 100% !important;
+        max-width: 340px !important;
+        margin: 0 auto !important;
+        gap: 24px !important;
+    }
+
+    .couple-section .couple-grid > .person,
+    .couple-section .couple-grid > .ampersand {
+        display: block !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        text-align: center !important;
+    }
+
+    .couple-section .couple-grid > .ampersand {
+        width: auto !important;
+        font-size: 34px !important;
+        line-height: 1 !important;
+    }
+
+    .couple-section .person p,
+    .couple-section .person .person-fullname,
+    .couple-section .person .instagram-button {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-wrap: break-word !important;
+        word-break: normal !important;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .story-photo-collage.story-photo-single {
+        width: min(100% - 72px, 330px) !important;
+    }
+
+    .story-photo-collage.story-photo-single .story-photo-right {
+        height: min(94vw, 370px) !important;
+    }
+}
+
+/* Kolase satu foto: hanya satu bingkai luar, tanpa garis/bingkai kedua di dalam. */
+.story-photo-collage.story-photo-single .story-photo-right {
+    border: 0 !important;
+    box-shadow: 0 14px 25px rgba(46, 81, 90, .16) !important;
+}
+
+.story-photo-collage.story-photo-single .story-photo-right::before {
+    display: none !important;
+    content: none !important;
+}
+
+/* Bingkai tunggal dengan cekungan setengah lingkaran di dua pojok atas. */
+.story-photo-collage.story-photo-single .story-photo-right {
+    clip-path: none !important;
+    -webkit-clip-path: none !important;
+    overflow: hidden !important;
+}
+
+.story-photo-collage.story-photo-single .story-photo-right::before {
+    content: "" !important;
+    display: block !important;
+    position: absolute !important;
+    z-index: 3 !important;
+    inset: -2px !important;
+    border: 0 !important;
+    background:
+        radial-gradient(circle 34px at 0 0, var(--cream) 0 97%, transparent 98%),
+        radial-gradient(circle 34px at 100% 0, var(--cream) 0 97%, transparent 98%),
+        radial-gradient(circle 34px at 0 100%, var(--cream) 0 97%, transparent 98%),
+        radial-gradient(circle 34px at 100% 100%, var(--cream) 0 97%, transparent 98%) !important;
+    pointer-events: none !important;
+}
+
+@media screen and (max-width: 767px) {
+    .story-photo-collage.story-photo-single .story-photo-right::before {
+        background:
+            radial-gradient(circle 28px at 0 0, var(--cream) 0 97%, transparent 98%),
+            radial-gradient(circle 28px at 100% 0, var(--cream) 0 97%, transparent 98%),
+            radial-gradient(circle 28px at 0 100%, var(--cream) 0 97%, transparent 98%),
+            radial-gradient(circle 28px at 100% 100%, var(--cream) 0 97%, transparent 98%) !important;
     }
 }
 
