@@ -327,7 +327,7 @@
                     </div>
                 </div>
 
-                <a href="https://maps.google.com/"
+                <a href="https://maps.app.goo.gl/3zzNQQdr4N5qFugEA"
                    target="_blank"
                    rel="noopener noreferrer"
                    class="event-location-button">
@@ -371,7 +371,7 @@
                     </div>
                 </div>
 
-                <a href="https://maps.google.com/"
+                <a href="https://maps.app.goo.gl/3zzNQQdr4N5qFugEA"
                    target="_blank"
                    rel="noopener noreferrer"
                    class="event-location-button">
